@@ -20,7 +20,7 @@
   <img alt="Tests" src="https://img.shields.io/badge/tests-120%20passing-7c3aed">
   <img alt="Zero dependencies" src="https://img.shields.io/badge/dependencies-0-1d4ed8">
   <img alt="Offline-first" src="https://img.shields.io/badge/offline--first-yes-6d28d9">
-  <img alt="Node >= 18" src="https://img.shields.io/badge/node-%3E%3D18-2563eb">
+  <img alt="Node 18+" src="https://img.shields.io/badge/node-18%2B-2563eb">
   <img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-059669">
 </p>
 
@@ -32,6 +32,25 @@
 > pick a title, caption and hashtags from the generated Upload Pack → check your
 > readiness % → post. Everything runs on your device. [Try it now →](https://durveshgurav.github.io/HookForge/)
 > (or open [`web/index.html`](web/index.html) locally — it's one self-contained file).
+
+
+## 📱 Use it like an app — no .exe / .apk needed
+
+HookForge is a **PWA (installable web app)**. There is no exe or apk to download —
+you install it straight from the browser, and it then opens like a normal app,
+full-screen, and works **offline after the first load**.
+
+👉 **Live demo / install link: https://durveshgurav.github.io/HookForge/**
+
+| Device | How to install |
+|---|---|
+| 🤖 **Android (Chrome)** | Open the link → tap **⋮** menu → **Install app** (or **Add to Home screen**) |
+| 🍎 **iPhone (Safari)** | Open the link → tap **Share** → **Add to Home Screen** |
+| 💻 **Laptop / PC (Chrome or Edge)** | Open the link → click the **install icon** in the address bar (or ⋮ → **Install HookForge**) |
+
+That's it — no Play Store, no installer, no account. Your drafts and history stay
+on your device. The **web app needs nothing installed**; Node 18+ is only for the
+optional developer CLI below.
 
 ---
 

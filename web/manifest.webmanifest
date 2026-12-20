@@ -1,0 +1,18 @@
+{
+  "name": "HookForge \u2014 Shorts & Reels pre-upload dashboard",
+  "short_name": "HookForge",
+  "description": "Audit the first 5 seconds, then ship the whole upload. Free, offline, no signup.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0b0620",
+  "theme_color": "#0b0620",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
