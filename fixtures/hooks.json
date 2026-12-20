@@ -1,0 +1,140 @@
+{
+  "hooks": [
+    {
+      "expectedMechanism": "curiosity-gap",
+      "expectedTier": "strong",
+      "id": "strong-roblox-01",
+      "niche": "Roblox/gaming",
+      "notes": "Number plus hidden/nobody curiosity gap, specific game, clear win payoff in 13 words.",
+      "preset": "talking-head",
+      "text": "3 hidden Roblox settings nobody turns on that win every Blox Fruits raid"
+    },
+    {
+      "expectedMechanism": "contrarian-claim",
+      "expectedTier": "strong",
+      "id": "strong-coding-01",
+      "niche": "coding",
+      "notes": "Stop/wrong contrarian reframe, one specific culprit, quantified 10-second cost.",
+      "preset": "faceless-explainer",
+      "text": "Stop blaming your laptop: this 1 wrong loop makes every run 10 seconds slower"
+    },
+    {
+      "expectedMechanism": "stakes-outcome",
+      "expectedTier": "strong",
+      "id": "strong-finance-01",
+      "niche": "finance",
+      "notes": "Concrete amount and timeframe, small countable action, second-person callout.",
+      "preset": "talking-head",
+      "text": "I saved 50000 rupees in 90 days by cancelling 4 subscriptions you probably still pay for"
+    },
+    {
+      "expectedMechanism": "direct-warning",
+      "expectedTier": "strong",
+      "id": "strong-fitness-01",
+      "niche": "fitness",
+      "notes": "Explicit warning, two numbers, named mistake, pain point the viewer recognises.",
+      "preset": "talking-head",
+      "text": "Warning: 7 days of this 10-minute mistake is why your push-ups never get easier"
+    },
+    {
+      "expectedMechanism": "direct-warning",
+      "expectedTier": "strong",
+      "id": "strong-cooking-01",
+      "niche": "cooking",
+      "notes": "Warning plus avoid-this framing, one cheap ingredient curiosity gap, restaurant-quality payoff.",
+      "preset": "talking-head",
+      "text": "Warning: avoid plain pasta water, 1 cheap ingredient makes sauce stick like a restaurant"
+    },
+    {
+      "expectedMechanism": "curiosity-gap",
+      "expectedTier": "mediocre",
+      "id": "mediocre-study-01",
+      "niche": "study",
+      "notes": "Clear topic and promise, but no stakes, numbers, or curiosity gap.",
+      "preset": "whiteboard-stickman",
+      "text": "Here is how I revise biology notes before an exam"
+    },
+    {
+      "expectedMechanism": "pattern-interrupt",
+      "expectedTier": "mediocre",
+      "id": "mediocre-product-01",
+      "niche": "product-demo",
+      "notes": "Clear benefit statement, plain wording, nothing specific to stop the scroll.",
+      "preset": "product-demo",
+      "text": "This app helps you organize tasks and plan your day"
+    },
+    {
+      "expectedMechanism": "throat-clearing",
+      "expectedTier": "mediocre",
+      "id": "mediocre-gaming-01",
+      "niche": "Roblox/gaming",
+      "notes": "Names the game and activity, but no challenge, stakes, or payoff clue; no mechanism fires.",
+      "preset": "talking-head",
+      "text": "Today we are playing a new Roblox obby with friends"
+    },
+    {
+      "expectedMechanism": "curiosity-gap",
+      "expectedTier": "mediocre",
+      "id": "mediocre-coding-01",
+      "niche": "coding",
+      "notes": "Honest tutorial framing, clear topic, no reason to watch now.",
+      "preset": "faceless-explainer",
+      "text": "Let me show you how functions work in JavaScript"
+    },
+    {
+      "expectedMechanism": "stakes-outcome",
+      "expectedTier": "mediocre",
+      "id": "mediocre-finance-01",
+      "niche": "finance",
+      "notes": "True and clear, but generic advice with no number, story, or tension.",
+      "preset": "talking-head",
+      "text": "Saving a little money each month can help your future plans"
+    },
+    {
+      "expectedMechanism": "throat-clearing",
+      "expectedTier": "weak",
+      "id": "weak-throat-clearing-01",
+      "niche": "Roblox/gaming",
+      "notes": "Classic throat-clearing opener; vague topic ('some things'), no payoff promised.",
+      "preset": "talking-head",
+      "text": "Hey guys welcome back to my channel today we are going to talk about some things"
+    },
+    {
+      "expectedMechanism": "throat-clearing",
+      "expectedTier": "weak",
+      "id": "weak-throat-clearing-02",
+      "niche": "study",
+      "notes": "Long greeting before any content, vague 'a few thoughts', rushed for a 0-5s hook.",
+      "preset": "faceless-explainer",
+      "text": "Hey everyone welcome back hope you are doing well in todays video I wanted to share a few thoughts about studying and stuff like that"
+    },
+    {
+      "expectedMechanism": "throat-clearing",
+      "expectedTier": "weak",
+      "id": "weak-vague-fitness-01",
+      "niche": "fitness",
+      "notes": "Filler opener, vague topic with zero promise, nothing to stop the scroll.",
+      "preset": "talking-head",
+      "text": "Um so yeah this is just a video about fitness stuff"
+    },
+    {
+      "expectedMechanism": "throat-clearing",
+      "expectedTier": "weak",
+      "id": "weak-vague-product-01",
+      "niche": "product-demo",
+      "notes": "Filler words, unnamed 'thing', hedged claim, no benefit or payoff.",
+      "preset": "product-demo",
+      "text": "Um so basically I made this thing and it is pretty cool I guess"
+    },
+    {
+      "expectedMechanism": "throat-clearing",
+      "expectedTier": "weak",
+      "id": "weak-long-cooking-01",
+      "niche": "cooking",
+      "notes": "Far too long for the hook window, 'something nice' is vague, no dish or payoff named.",
+      "preset": "talking-head",
+      "text": "In this video we will be cooking something really nice and tasty and I hope you all enjoy watching it because it took a long time to make honestly"
+    }
+  ],
+  "version": "1.0.0"
+}

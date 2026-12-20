@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.0.0",
+  "overallScore": 31,
+  "grade": "F",
+  "tier": "weak",
+  "input": {
+    "text": "Hey guys welcome back to my channel, in today's video we are going to talk about some stuff",
+    "preset": "talking-head",
+    "platform": "youtube-shorts"
+  },
+  "mechanism": {
+    "primary": "throat-clearing",
+    "confidence": 0.89,
+    "signals": [
+      "throat-clearing: \"filler opener 'hey guys'\"",
+      "throat-clearing: \"Hey guys\"",
+      "throat-clearing: \"welcome back\"",
+      "throat-clearing: \"in today's video\"",
+      "throat-clearing: \"we are going to talk\""
+    ],
+    "scores": {
+      "curiosity-gap": 0,
+      "contrarian-claim": 0,
+      "stakes-outcome": 0,
+      "pattern-interrupt": 0,
+      "direct-warning": 0,
+      "throat-clearing": 100
+    }
+  },
+  "pacing": {
+    "wordCount": 18,
+    "durationSeconds": 5,
+    "durationEstimated": true,
+    "wordsPerSecond": 3.6,
+    "wps0to3": 3.6,
+    "wps0to5": 3.6,
+    "words0to3": 10.8,
+    "words0to5": 18,
+    "status": "good"
+  },
+  "subScores": {
+    "hookStrength": 11,
+    "pacing": 70,
+    "clarity": 26,
+    "payoff": 10,
+    "specificity": 10,
+    "safeZone": 100
+  },
+  "flags": [
+    {
+      "code": "filler-opener",
+      "severity": "critical",
+      "message": "Opens with filler (\"hey guys\") instead of a hook — viewers decide in the first seconds."
+    },
+    {
+      "code": "throat-clearing",
+      "severity": "warn",
+      "message": "The opening reads as throat-clearing (greeting / setup) rather than a hook mechanism."
+    },
+    {
+      "code": "passive-ramp-up",
+      "severity": "warn",
+      "message": "Contains a passive ramp-up (\"we are going to…\", \"in today's video…\") that delays the actual hook."
+    },
+    {
+      "code": "missing-payoff",
+      "severity": "warn",
+      "message": "No payoff clue in the opening — no number, result, deadline, or \"by the end\" promise to watch for."
+    },
+    {
+      "code": "vague-language",
+      "severity": "warn",
+      "message": "Vague words (stuff, some) weaken the hook — replace them with specifics."
+    },
+    {
+      "code": "no-specifics",
+      "severity": "info",
+      "message": "Few concrete specifics (numbers, timeframes, named things) — specific hooks feel more credible."
+    }
+  ],
+  "recommendations": [
+    "Cut the greeting and open directly with the claim, question, or warning — greet later if at all.",
+    "Delete the ramp-up (\"we are going to talk about…\") and state the topic as a hook instead.",
+    "Add a payoff clue: a number, a result, a timeframe, or a \"by the end\" promise.",
+    "Swap vague words for a number, timeframe, or named thing viewers can picture.",
+    "Say the hook to camera in one breath — if you need a warm-up line first, cut it."
+  ],
+  "rewrites": [
+    {
+      "mechanism": "curiosity-gap",
+      "text": "Why does nobody talk about your next video? Watch what happens next.",
+      "rationale": "Opens a curiosity gap around your next video and promises the answer is coming, so viewers stay to close the loop."
+    },
+    {
+      "mechanism": "contrarian-claim",
+      "text": "Stop getting your next video wrong — here's what actually works.",
+      "rationale": "Contradicts what viewers think they know about your next video, creating tension they need resolved."
+    },
+    {
+      "mechanism": "stakes-outcome",
+      "text": "Your next video can cost you more than you think — here's the fix.",
+      "rationale": "Puts a concrete cost on your next video up front, so the payoff feels urgent rather than optional."
+    }
+  ],
+  "safeZone": {
+    "platform": "youtube-shorts",
+    "box": {
+      "x": 175,
+      "y": 380,
+      "width": 650,
+      "height": 180
+    },
+    "violations": [],
+    "score": 100,
+    "safe": true
+  },
+  "meta": {
+    "tool": "hookforge",
+    "version": "1.0.0",
+    "deterministic": true,
+    "preset": "talking-head"
+  }
+}

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-label="HookForge dashboard mockup: sidebar navigation, readiness donut and score cards">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241260"/><stop offset=".55" stop-color="#150d3a"/><stop offset="1" stop-color="#0a1c44"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="vio" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="680" fill="url(#bg)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <!-- sidebar -->
+    <rect x="28" y="28" width="248" height="624" rx="22" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+    <rect x="52" y="52" width="44" height="44" rx="13" fill="url(#vio)"/>
+    <path d="M79 60 66 80h8l-2 14 13-20h-8l2-14z" fill="#fff"/>
+    <text x="108" y="80" font-size="27" font-weight="800" fill="#f1efff">Hook<tspan fill="#a78bfa">Forge</tspan></text>
+    <text x="108" y="100" font-size="13" fill="#b8b3d9">Pre-upload dashboard</text>
+    <g font-size="16" font-weight="700">
+      <rect x="44" y="126" width="216" height="44" rx="12" fill="url(#vio)"/>
+      <rect x="44" y="126" width="4" height="44" fill="#fbcfe8"/>
+      <text x="68" y="154" fill="#ffffff">Dashboard</text>
+      <text x="68" y="198" fill="#b8b3d9">Hook Analyzer</text>
+      <text x="68" y="242" fill="#b8b3d9">Upload Studio</text>
+      <text x="68" y="282" font-size="11" letter-spacing="2" fill="#8b86b8">TOOLS</text>
+      <text x="68" y="316" fill="#b8b3d9">Safe Zones</text>
+      <text x="68" y="360" fill="#b8b3d9">Thumbnail</text>
+      <text x="68" y="404" fill="#b8b3d9">Subtitles</text>
+      <text x="68" y="448" fill="#b8b3d9">A/B Compare</text>
+      <text x="68" y="492" fill="#b8b3d9">Planner</text>
+      <text x="68" y="536" fill="#b8b3d9">History &amp; Reports</text>
+    </g>
+    <rect x="44" y="562" width="216" height="70" rx="14" fill="#060518" fill-opacity=".55" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="60" y="588" font-size="11" letter-spacing="2" fill="#8b86b8">UPLOAD READINESS</text>
+    <text x="60" y="618" font-size="26" font-weight="800" fill="#f1efff">83%</text>
+    <rect x="140" y="604" width="104" height="9" rx="4.5" fill="#ffffff" fill-opacity=".12"/>
+    <rect x="140" y="604" width="86" height="9" rx="4.5" fill="url(#acc)"/>
+    <!-- topbar -->
+    <rect x="300" y="28" width="872" height="74" rx="20" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="330" y="62" font-size="24" font-weight="800" fill="#f1efff">Dashboard</text>
+    <text x="330" y="86" font-size="14" fill="#b8b3d9">Your upload at a glance</text>
+    <rect x="606" y="46" width="168" height="38" rx="12" fill="#060518" fill-opacity=".6" stroke="#fbcfe8" stroke-opacity=".45"/>
+    <rect x="622" y="56" width="20" height="13" rx="3" fill="none" stroke="#a78bfa" stroke-width="2"/>
+    <rect x="646" y="60" width="7" height="11" rx="2" fill="none" stroke="#a78bfa" stroke-width="2"/>
+    <text x="662" y="70" font-size="13" font-weight="700" fill="#f1efff">Auto · 1280px</text>
+    <rect x="790" y="46" width="212" height="38" rx="12" fill="#060518" fill-opacity=".6" stroke="#a78bfa" stroke-opacity=".4"/>
+    <text x="812" y="70" font-size="14" font-weight="700" fill="#b8b3d9">Shorts</text>
+    <text x="880" y="70" font-size="14" font-weight="700" fill="#b8b3d9">Reels</text>
+    <rect x="938" y="50" width="56" height="30" rx="9" fill="url(#vio)"/>
+    <text x="950" y="70" font-size="14" font-weight="700" fill="#ffffff">Both</text>
+    <rect x="1018" y="46" width="130" height="38" rx="12" fill="url(#vio)"/>
+    <text x="1038" y="70" font-size="14" font-weight="800" fill="#ffffff">+ New analysis</text>
+    <!-- readiness donut card -->
+    <rect x="300" y="126" width="300" height="300" rx="20" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="328" y="162" font-size="17" font-weight="800" fill="#f1efff">Upload readiness</text>
+    <circle cx="450" cy="282" r="80" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="15"/>
+    <circle cx="450" cy="282" r="80" fill="none" stroke="url(#acc)" stroke-width="15" stroke-linecap="round"
+            stroke-dasharray="502.65" stroke-dashoffset="85.45" transform="rotate(-90 450 282)"/>
+    <text x="450" y="292" font-size="46" font-weight="850" fill="#f1efff" text-anchor="middle">83%</text>
+    <text x="450" y="318" font-size="15" font-weight="800" fill="#fbcfe8" text-anchor="middle">Grade B</text>
+    <!-- stat cards -->
+    <g>
+      <rect x="624" y="126" width="268" height="142" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="648" y="158" font-size="12" letter-spacing="2" font-weight="800" fill="#b8b3d9">HOOK SCORE</text>
+      <text x="648" y="206" font-size="40" font-weight="850" fill="#f1efff">84<tspan font-size="16" fill="#8b86b8"> /100</tspan></text>
+      <rect x="648" y="226" width="220" height="8" rx="4" fill="#ffffff" fill-opacity=".12"/>
+      <rect x="648" y="226" width="185" height="8" rx="4" fill="url(#acc)"/>
+      <rect x="908" y="126" width="264" height="142" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="932" y="158" font-size="12" letter-spacing="2" font-weight="800" fill="#b8b3d9">TITLE SCORE</text>
+      <text x="932" y="206" font-size="40" font-weight="850" fill="#f1efff">87<tspan font-size="16" fill="#8b86b8"> /100</tspan></text>
+      <rect x="932" y="226" width="216" height="8" rx="4" fill="#ffffff" fill-opacity=".12"/>
+      <rect x="932" y="226" width="188" height="8" rx="4" fill="url(#acc)"/>
+      <rect x="624" y="284" width="268" height="142" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="648" y="316" font-size="12" letter-spacing="2" font-weight="800" fill="#b8b3d9">CAPTION</text>
+      <text x="648" y="364" font-size="40" font-weight="850" fill="#f1efff">100<tspan font-size="16" fill="#8b86b8"> /100</tspan></text>
+      <rect x="648" y="384" width="220" height="8" rx="4" fill="#ffffff" fill-opacity=".12"/>
+      <rect x="648" y="384" width="220" height="8" rx="4" fill="url(#acc)"/>
+      <rect x="908" y="284" width="264" height="142" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="932" y="316" font-size="12" letter-spacing="2" font-weight="800" fill="#b8b3d9">SAFE ZONE</text>
+      <text x="932" y="364" font-size="40" font-weight="850" fill="#f1efff">100<tspan font-size="16" fill="#8b86b8"> /100</tspan></text>
+      <rect x="932" y="384" width="216" height="8" rx="4" fill="#ffffff" fill-opacity=".12"/>
+      <rect x="932" y="384" width="216" height="8" rx="4" fill="url(#acc)"/>
+    </g>
+    <!-- checklist + tools row -->
+    <rect x="300" y="450" width="548" height="202" rx="20" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="328" y="486" font-size="17" font-weight="800" fill="#f1efff">Readiness checklist</text>
+    <g font-size="15" font-weight="700">
+      <rect x="328" y="504" width="64" height="26" rx="13" fill="#34d399" fill-opacity=".2" stroke="#34d399" stroke-opacity=".6"/>
+      <text x="342" y="522" fill="#6ee7b7">PASS</text>
+      <text x="408" y="522" fill="#f1efff">Hook</text>
+      <text x="820" y="522" fill="#f1efff" text-anchor="end">84 / 100</text>
+      <rect x="328" y="544" width="64" height="26" rx="13" fill="#34d399" fill-opacity=".2" stroke="#34d399" stroke-opacity=".6"/>
+      <text x="342" y="562" fill="#6ee7b7">PASS</text>
+      <text x="408" y="562" fill="#f1efff">Title</text>
+      <text x="820" y="562" fill="#f1efff" text-anchor="end">87 / 100</text>
+      <rect x="328" y="584" width="82" height="26" rx="13" fill="#fbbf24" fill-opacity=".16" stroke="#fbbf24" stroke-opacity=".6"/>
+      <text x="342" y="602" fill="#fcd34d">MISSING</text>
+      <text x="426" y="602" fill="#f1efff">Thumbnail / cover</text>
+      <text x="820" y="602" fill="#f1efff" text-anchor="end">—</text>
+    </g>
+    <rect x="872" y="450" width="300" height="202" rx="20" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="900" y="486" font-size="17" font-weight="800" fill="#f1efff">Post today</text>
+    <text x="900" y="532" font-size="25" font-weight="850" fill="#fbcfe8">7–10 pm</text>
+    <text x="900" y="560" font-size="14" fill="#b8b3d9">Gaming · Asia/Kolkata</text>
+    <text x="900" y="584" font-size="14" fill="#b8b3d9">Generic starting point —</text>
+    <text x="900" y="606" font-size="14" fill="#b8b3d9">test against your analytics.</text>
+  </g>
+</svg>

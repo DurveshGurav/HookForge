@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="HookForge — Shorts and Reels Hook Analyzer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/><stop offset=".55" stop-color="#4c1d95"/><stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <circle cx="1060" cy="40" r="190" fill="#7c3aed" opacity=".28"/>
+  <circle cx="90" cy="380" r="150" fill="#2563eb" opacity=".25"/>
+  <!-- phone mock -->
+  <g transform="translate(905,42)">
+    <rect width="178" height="316" rx="26" fill="#0b1026" stroke="#a78bfa" stroke-width="3"/>
+    <rect x="14" y="42" width="150" height="34" rx="8" fill="#7c3aed" opacity=".85"/>
+    <text x="89" y="65" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">STOP scrolling</text>
+    <rect x="14" y="92" width="108" height="12" rx="6" fill="#c4b5fd" opacity=".8"/>
+    <rect x="14" y="114" width="132" height="12" rx="6" fill="#93c5fd" opacity=".7"/>
+    <circle cx="150" cy="196" r="15" fill="#312e81" stroke="#a78bfa" stroke-width="2"/>
+    <circle cx="150" cy="238" r="15" fill="#312e81" stroke="#a78bfa" stroke-width="2"/>
+    <circle cx="150" cy="280" r="15" fill="#312e81" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="14" y="262" width="104" height="40" rx="8" fill="#1e293b" opacity=".9"/>
+    <text x="24" y="288" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#e0e7ff">score 92 / 100</text>
+    <rect x="14" y="14" width="150" height="18" rx="9" fill="none" stroke="#f87171" stroke-width="2" stroke-dasharray="5 4"/>
+  </g>
+  <text x="72" y="128" font-family="Segoe UI,Arial,sans-serif" font-size="84" font-weight="800" fill="#ffffff">Hook<tspan fill="url(#accent)">Forge</tspan></text>
+  <text x="76" y="182" font-family="Segoe UI,Arial,sans-serif" font-size="30" fill="#ddd6fe">Audit the first 5 seconds — then ship the whole upload.</text>
+  <text x="76" y="226" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#bfdbfe">Hook scoring · Upload Pack · subtitles · readiness checks</text>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">
+    <rect x="76" y="262" width="168" height="38" rx="19" fill="#ffffff" opacity=".14"/><text x="160" y="287" text-anchor="middle" fill="#fff">OFFLINE-FIRST</text>
+    <rect x="260" y="262" width="196" height="38" rx="19" fill="#ffffff" opacity=".14"/><text x="358" y="287" text-anchor="middle" fill="#fff">ZERO DEPENDENCIES</text>
+    <rect x="472" y="262" width="196" height="38" rx="19" fill="#ffffff" opacity=".14"/><text x="570" y="287" text-anchor="middle" fill="#fff">NO API KEY NEEDED</text>
+  </g>
+  <text x="76" y="348" font-family="Consolas,monospace" font-size="19" fill="#a5b4fc">$ hookforge pack "Stop doing this mistake" --niche gaming</text>
+</svg>

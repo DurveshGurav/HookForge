@@ -1,0 +1,431 @@
+{
+  "$defs": {
+    "box": {
+      "additionalProperties": false,
+      "properties": {
+        "height": {
+          "exclusiveMinimum": 0,
+          "maximum": 1000,
+          "type": "number"
+        },
+        "width": {
+          "exclusiveMinimum": 0,
+          "maximum": 1000,
+          "type": "number"
+        },
+        "x": {
+          "maximum": 1000,
+          "minimum": 0,
+          "type": "number"
+        },
+        "y": {
+          "maximum": 1000,
+          "minimum": 0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "type": "object"
+    },
+    "mechanism": {
+      "enum": [
+        "curiosity-gap",
+        "contrarian-claim",
+        "stakes-outcome",
+        "pattern-interrupt",
+        "direct-warning",
+        "throat-clearing"
+      ]
+    },
+    "mechanismScore": {
+      "maximum": 100,
+      "minimum": 0,
+      "type": "number"
+    },
+    "platform": {
+      "enum": [
+        "youtube-shorts",
+        "instagram-reels"
+      ]
+    },
+    "presetId": {
+      "enum": [
+        "talking-head",
+        "faceless-explainer",
+        "whiteboard-stickman",
+        "product-demo"
+      ]
+    },
+    "score": {
+      "maximum": 100,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "severity": {
+      "enum": [
+        "info",
+        "warn",
+        "critical"
+      ]
+    }
+  },
+  "$id": "urn:hookforge:schema:hook-report:1.0.0",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Deterministic analysis report for the first 0-5 seconds of a YouTube Short or Instagram Reel, produced by analyzeHook() in src/core.",
+  "properties": {
+    "flags": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "severity": {
+            "$ref": "#/$defs/severity"
+          }
+        },
+        "required": [
+          "code",
+          "severity",
+          "message"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "grade": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    "input": {
+      "additionalProperties": true,
+      "properties": {
+        "platform": {
+          "$ref": "#/$defs/platform"
+        },
+        "preset": {
+          "$ref": "#/$defs/presetId"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "preset",
+        "platform"
+      ],
+      "type": "object"
+    },
+    "mechanism": {
+      "additionalProperties": false,
+      "properties": {
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        "primary": {
+          "$ref": "#/$defs/mechanism"
+        },
+        "scores": {
+          "additionalProperties": false,
+          "properties": {
+            "contrarian-claim": {
+              "$ref": "#/$defs/mechanismScore"
+            },
+            "curiosity-gap": {
+              "$ref": "#/$defs/mechanismScore"
+            },
+            "direct-warning": {
+              "$ref": "#/$defs/mechanismScore"
+            },
+            "pattern-interrupt": {
+              "$ref": "#/$defs/mechanismScore"
+            },
+            "stakes-outcome": {
+              "$ref": "#/$defs/mechanismScore"
+            },
+            "throat-clearing": {
+              "$ref": "#/$defs/mechanismScore"
+            }
+          },
+          "required": [
+            "curiosity-gap",
+            "contrarian-claim",
+            "stakes-outcome",
+            "pattern-interrupt",
+            "direct-warning",
+            "throat-clearing"
+          ],
+          "type": "object"
+        },
+        "signals": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "primary",
+        "confidence",
+        "signals",
+        "scores"
+      ],
+      "type": "object"
+    },
+    "meta": {
+      "additionalProperties": true,
+      "properties": {
+        "deterministic": {
+          "const": true
+        },
+        "preset": {
+          "$ref": "#/$defs/presetId"
+        },
+        "tool": {
+          "const": "hookforge"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        }
+      },
+      "required": [
+        "tool",
+        "version",
+        "deterministic",
+        "preset"
+      ],
+      "type": "object"
+    },
+    "overallScore": {
+      "$ref": "#/$defs/score"
+    },
+    "pacing": {
+      "additionalProperties": false,
+      "properties": {
+        "durationEstimated": {
+          "type": "boolean"
+        },
+        "durationSeconds": {
+          "exclusiveMinimum": 0,
+          "type": "number"
+        },
+        "status": {
+          "enum": [
+            "rushed",
+            "sluggish",
+            "good"
+          ]
+        },
+        "wordCount": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "words0to3": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "words0to5": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "wordsPerSecond": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "wps0to3": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "wps0to5": {
+          "minimum": 0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "wordCount",
+        "durationSeconds",
+        "durationEstimated",
+        "wordsPerSecond",
+        "wps0to3",
+        "wps0to5",
+        "words0to3",
+        "words0to5",
+        "status"
+      ],
+      "type": "object"
+    },
+    "recommendations": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "rewrites": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "mechanism": {
+            "$ref": "#/$defs/mechanism"
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "text": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "mechanism",
+          "text",
+          "rationale"
+        ],
+        "type": "object"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "type": "array"
+    },
+    "safeZone": {
+      "additionalProperties": false,
+      "properties": {
+        "box": {
+          "$ref": "#/$defs/box"
+        },
+        "platform": {
+          "$ref": "#/$defs/platform"
+        },
+        "safe": {
+          "type": "boolean"
+        },
+        "score": {
+          "$ref": "#/$defs/score"
+        },
+        "violations": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "message": {
+                "type": "string"
+              },
+              "overlapPercent": {
+                "maximum": 100,
+                "minimum": 0,
+                "type": "number"
+              },
+              "platform": {
+                "$ref": "#/$defs/platform"
+              },
+              "severity": {
+                "$ref": "#/$defs/severity"
+              },
+              "zoneId": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "zoneId",
+              "label",
+              "platform",
+              "overlapPercent",
+              "severity",
+              "message"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "platform",
+        "box",
+        "violations",
+        "score",
+        "safe"
+      ],
+      "type": "object"
+    },
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "subScores": {
+      "additionalProperties": false,
+      "properties": {
+        "clarity": {
+          "$ref": "#/$defs/score"
+        },
+        "hookStrength": {
+          "$ref": "#/$defs/score"
+        },
+        "pacing": {
+          "$ref": "#/$defs/score"
+        },
+        "payoff": {
+          "$ref": "#/$defs/score"
+        },
+        "safeZone": {
+          "$ref": "#/$defs/score"
+        },
+        "specificity": {
+          "$ref": "#/$defs/score"
+        }
+      },
+      "required": [
+        "hookStrength",
+        "pacing",
+        "clarity",
+        "payoff",
+        "specificity",
+        "safeZone"
+      ],
+      "type": "object"
+    },
+    "tier": {
+      "enum": [
+        "strong",
+        "mediocre",
+        "weak"
+      ]
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "overallScore",
+    "grade",
+    "tier",
+    "input",
+    "mechanism",
+    "pacing",
+    "subScores",
+    "flags",
+    "recommendations",
+    "rewrites",
+    "safeZone",
+    "meta"
+  ],
+  "title": "HookForge Hook Report",
+  "type": "object"
+}

@@ -1,0 +1,184 @@
+{
+  "packVersion": "1.0",
+  "hook": "Stop doing this Roblox mistake — it's costing you 10,000 Robux every week",
+  "topic": "Roblox mistakes",
+  "niche": "gaming",
+  "platform": "both",
+  "ctaGoal": "comments",
+  "titles": [
+    {
+      "title": "3 Roblox mistakes you can fix today",
+      "style": "list-number",
+      "score": 78,
+      "grade": "B",
+      "flags": []
+    },
+    {
+      "title": "This Roblox mistake is costing you every week",
+      "style": "stakes",
+      "score": 77,
+      "grade": "B",
+      "flags": [
+        {
+          "code": "no-number",
+          "severity": "info",
+          "message": "No number in the title; numbers make the payoff concrete and scannable.",
+          "fix": "Add a specific number if the video honestly has one (3 mistakes, 30 days, 10,000 Robux)."
+        }
+      ]
+    },
+    {
+      "title": "Why nobody talks about Roblox mistakes",
+      "style": "curiosity",
+      "score": 73,
+      "grade": "B",
+      "flags": []
+    },
+    {
+      "title": "Warning: avoid this Roblox mistake",
+      "style": "direct-warning",
+      "score": 73,
+      "grade": "B",
+      "flags": [
+        {
+          "code": "no-number",
+          "severity": "info",
+          "message": "No number in the title; numbers make the payoff concrete and scannable.",
+          "fix": "Add a specific number if the video honestly has one (3 mistakes, 30 days, 10,000 Robux)."
+        }
+      ]
+    },
+    {
+      "title": "Everything you know about Roblox mistakes is wrong",
+      "style": "contrarian",
+      "score": 68,
+      "grade": "C",
+      "flags": [
+        {
+          "code": "no-number",
+          "severity": "info",
+          "message": "No number in the title; numbers make the payoff concrete and scannable.",
+          "fix": "Add a specific number if the video honestly has one (3 mistakes, 30 days, 10,000 Robux)."
+        }
+      ]
+    }
+  ],
+  "chosenTitle": "3 Roblox mistakes you can fix today",
+  "youtube": {
+    "title": "3 Roblox mistakes you can fix today",
+    "description": "Stop doing this Roblox mistake — it's costing you 10,000 Robux every week\n\n• What most people get wrong about Roblox mistakes\n• The exact fix, step by step\n• What to do in the next 24 hours\n\nSubscribe for more — new videos every week.\n\n#gaming #gamingtips #gamingclips #robloxmistakes #roblox",
+    "tags": [
+      "roblox mistakes",
+      "gaming",
+      "roblox",
+      "mistake",
+      "costing",
+      "robux",
+      "week",
+      "mistakes",
+      "fix",
+      "roblox mistakes tips",
+      "how to roblox mistakes",
+      "shorts"
+    ],
+    "tagsCharCount": 131,
+    "hashtags": [
+      "#gaming",
+      "#gamingtips",
+      "#gamingclips",
+      "#robloxmistakes",
+      "#roblox"
+    ],
+    "pinnedComment": "Which part of Roblox mistakes should I break down next? Comment below — and subscribe for the follow-up.",
+    "filename": "3-roblox-mistakes-you-can-fix-today.mp4"
+  },
+  "instagram": {
+    "caption": "Stop doing this Roblox mistake — it's costing you 10,000 Robux every week\n\n• What most people get wrong about Roblox mistakes\n• The exact fix, step by step\n• What to do in the next 24 hours\n\nFollow for more — new reels every week.",
+    "hashtags": [
+      "#gaming",
+      "#gamer",
+      "#videogames",
+      "#gamingtips",
+      "#gamingclips",
+      "#gamingsetup",
+      "#robloxmistakes",
+      "#roblox",
+      "#robux",
+      "#week"
+    ],
+    "firstComment": "Which part of Roblox mistakes should I break down next? Tell me below — and follow for the follow-up.\n\n#gaming #gamer #videogames #gamingtips #gamingclips #gamingsetup #robloxmistakes #roblox #robux #week",
+    "altText": "Vertical video about Roblox mistakes. Stop doing this Roblox mistake — it's costing you 10,000 Robux every week On-screen captions explain the key points step by step.",
+    "filename": "3-roblox-mistakes-you-can-fix-today.mp4"
+  },
+  "pinnedComment": "Which part of Roblox mistakes should I break down next? Comment below — and subscribe for the follow-up.",
+  "altText": "Vertical video about Roblox mistakes. Stop doing this Roblox mistake — it's costing you 10,000 Robux every week On-screen captions explain the key points step by step.",
+  "filename": "3-roblox-mistakes-you-can-fix-today.mp4",
+  "tags": [
+    "roblox mistakes",
+    "gaming",
+    "roblox",
+    "mistake",
+    "costing",
+    "robux",
+    "week",
+    "mistakes",
+    "fix",
+    "roblox mistakes tips",
+    "how to roblox mistakes",
+    "shorts"
+  ],
+  "hashtags": [
+    "#gaming",
+    "#gamingtips",
+    "#gamingclips",
+    "#robloxmistakes",
+    "#roblox"
+  ],
+  "checklist": [
+    {
+      "item": "Rename the file",
+      "detail": "Upload the SEO filename from this pack instead of IMG_0001.mp4."
+    },
+    {
+      "item": "Check the first 2 seconds",
+      "detail": "Hook lands immediately, no logo/intro, payoff promised but held to the end."
+    },
+    {
+      "item": "Captions on",
+      "detail": "Burned-in captions or an uploaded SRT/VTT track; readable size, ≤2 lines per cue."
+    },
+    {
+      "item": "Safe zones clear",
+      "detail": "Captions and key visuals avoid the top/bottom platform UI overlays."
+    },
+    {
+      "item": "Cover frame",
+      "detail": "Pick a clear cover/thumbnail frame with one subject and readable text."
+    },
+    {
+      "item": "Upload to YouTube Shorts and Instagram Reels",
+      "detail": "Paste the title/caption, description, tags, and hashtags from this pack."
+    },
+    {
+      "item": "Alt text",
+      "detail": "Add the alt text from this pack where the platform supports it."
+    },
+    {
+      "item": "Pin the comment",
+      "detail": "Post and pin the pinned comment right after publishing to start replies."
+    },
+    {
+      "item": "Reply early",
+      "detail": "Reply to comments in the first hour; ask a follow-up question in each reply."
+    },
+    {
+      "item": "Cross-post check",
+      "detail": "If cross-posting, convert the pack (CTA/links/hashtags differ per platform) and remove watermarks."
+    }
+  ],
+  "notes": [
+    "Platform limits and specs are approximations — YouTube and Instagram change them over time and they can vary by account or region. Verify the current limits in the app before uploading.",
+    "Titles, hashtags, and tags here are deterministic heuristics to start from — not a ranking or reach guarantee. Test variants against your own analytics.",
+    "Both platform sections are populated; use convertPack() before cross-posting so CTAs, links, and hashtag counts match the target platform."
+  ]
+}

@@ -1,0 +1,7 @@
+file,overallScore,grade,tier,mechanism,hookStrength,pacing,clarity,payoff,specificity,safeZone,wordCount,wordsPerSecond,flagCount
+strong-coding.txt,79,B,strong,contrarian-claim,85,92,88,46,76,100,14,2.8,0
+strong-roblox.txt,78,B,strong,curiosity-gap,77,92,88,50,78,100,13,2.6,0
+mediocre-study.txt,53,D,mediocre,curiosity-gap,43,75,88,10,37,100,10,2,1
+mediocre-product.txt,52,D,mediocre,pattern-interrupt,37,75,88,10,40,100,10,2,1
+weak-vague-fitness.txt,37,F,weak,throat-clearing,11,81,51,10,16,100,11,2.2,5
+weak-throat-clearing.txt,33,F,weak,throat-clearing,11,81,31,10,10,100,16,3.2,6
